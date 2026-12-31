@@ -26,7 +26,7 @@
   <p><strong>Ferramentas</strong></p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel" alt="Git, GitHub, Docker, Postman, Figma e Vercel" />
   <p><strong>Inteligência artificial e automação</strong></p>
-  <p>Claude, Claude Code, ChatGPT, API da OpenAI, RAG, embeddings e n8n</p>
+  <img src="icones/ia.svg" alt="Claude, Claude Code, ChatGPT, API da OpenAI, RAG, embeddings e n8n" />
 </div>
 
 ---
