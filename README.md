@@ -1,7 +1,7 @@
 <h3 align="center">João Victor Olegário</h3>
 <p align="center">🚀 Desenvolvedor Full Stack | 📍 Extrema MG e Região</p>
 
-<p align="center"><img src="icones/faixa.svg" width="100%" alt="" /></p>
+<p align="center"><img src="icones/faixa-azul.svg" width="100%" alt="" /></p>
 
 <h3 align="center">Sobre Mim</h3>
 
@@ -11,7 +11,7 @@
   <a href="https://olegarioportfolio.pages.dev"><img src="https://img.shields.io/badge/Ver_meu_portfólio-1433F5?style=for-the-badge" alt="Ver meu portfólio" /></a>
 </div>
 
-<p align="center"><img src="icones/faixa.svg" width="100%" alt="" /></p>
+<p align="center"><img src="icones/faixa-azul.svg" width="100%" alt="" /></p>
 
 <h3 align="center">Tecnologias</h3>
 
@@ -28,7 +28,7 @@
   <img src="icones/ia.svg" alt="Claude, Claude Code, ChatGPT, API da OpenAI, RAG, embeddings e n8n" />
 </div>
 
-<p align="center"><img src="icones/faixa.svg" width="100%" alt="" /></p>
+<p align="center"><img src="icones/faixa-azul.svg" width="100%" alt="" /></p>
 
 <h3 align="center">Contato</h3>
 
@@ -37,7 +37,7 @@
   <a href="mailto:olegarioo.dev@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </div>
 
-<p align="center"><img src="icones/faixa.svg" width="100%" alt="" /></p>
+<p align="center"><img src="icones/faixa-azul.svg" width="100%" alt="" /></p>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/olegariodev/olegariodev/output/snake.svg" alt="Animação da cobrinha com as contribuições no GitHub" />
