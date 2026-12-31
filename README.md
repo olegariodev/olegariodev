@@ -13,17 +13,6 @@
 
 ---
 
-<h1 align="center">Projeto em destaque</h1>
-
-<h3 align="center"><a href="https://focora-frontend.onrender.com/app">Focora</a></h3>
-
-<p align="center">App para quem topou o desafio de estudar por 100 dias seguidos e quer um lugar só para isso: focar, acompanhar o progresso e não perder a sequência.</p>
-
-<p align="center">React, TypeScript, Tailwind CSS, NestJS, Prisma e PostgreSQL</p>
-
-<p align="center"><a href="https://focora-frontend.onrender.com/app">Abrir o app</a> · <a href="https://github.com/olegariodev/Focora">Ver o código</a></p>
-
----
 
 <h1 align="center">Tecnologias</h1>
 
